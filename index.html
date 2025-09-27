@@ -1,0 +1,191 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Feliz 1 mes mi amado Jonathan 💖</title>
+  <style>
+    body {
+      margin:0;
+      font-family: 'Segoe UI', Roboto, sans-serif;
+      background: linear-gradient(180deg,#061024 0%,#0b1220 100%);
+      color: #fff;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      min-height: 100vh;
+    }
+    .card {
+      background: rgba(255,255,255,0.05);
+      border-radius: 20px;
+      padding: 24px;
+      max-width: 900px;
+      width: 95%;
+      box-shadow: 0 10px 40px rgba(0,0,0,0.6);
+    }
+    h1 {
+      margin: 0;
+      font-size: 2.4rem;
+      text-align: center;
+    }
+    p.lead {
+      text-align: center;
+      margin: 10px 0 20px;
+      color: rgba(255,255,255,0.8);
+    }
+    .heart {
+      margin: 18px auto 24px;
+      width: 80px;
+      height: 80px;
+      border-radius: 50%;
+      background: linear-gradient(135deg,#ff6b6b,#ff9a9a);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      box-shadow: 0 8px 20px rgba(255,107,107,0.3);
+    }
+    .heart:after { content: '❤'; font-size: 38px; }
+    .btn {
+      display: inline-block;
+      margin: 0 auto;
+      padding: 10px 18px;
+      border-radius: 999px;
+      border: 1px solid rgba(255,255,255,0.2);
+      background: transparent;
+      color:#fff;
+      cursor: pointer;
+    }
+    .center { display: flex; flex-direction: column; align-items: center; }
+    .gallery {
+      display: grid;
+      grid-template-columns: repeat(auto-fit,minmax(220px,1fr));
+      gap: 16px;
+      margin-top: 20px;
+    }
+    .card-item {
+      background: rgba(255,255,255,0.04);
+      border-radius: 14px;
+      padding: 10px;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+    }
+    .thumb img {
+      width: 100%;
+      height: 180px;
+      object-fit: cover;
+      border-radius: 10px;
+    }
+    .text-over {
+      margin-top: 10px;
+      font-size: 0.95rem;
+      text-align: center;
+      color: #f1f5f9;
+    }
+    .music {
+      margin-top: 24px;
+      text-align:center;
+    }
+    iframe {
+      border-radius: 12px;
+      box-shadow: 0 4px 20px rgba(0,0,0,0.5);
+    }
+    footer {
+      margin-top: 16px;
+      text-align: center;
+      color: rgba(255,255,255,0.6);
+      font-size: 0.85rem;
+    }
+  </style>
+</head>
+<body>
+  <div class="card">
+    <div class="center">
+      <div class="heart"></div>
+      <h1>¡Feliz 1 mes!</h1>
+      <p class="lead">Un mes lleno de momentos que ya son eternos en mi corazón.</p>
+      <button id="showBtn" class="btn">Ver nuestra sorpresa</button>
+    </div>
+
+    <div id="surprise" style="display:none">
+      <div style="margin-top: 14px; text-align: center">
+        <p style="font-weight: 600; font-size:1.2rem">Lo nuestro apenas empieza ✨</p>
+        <p style="margin: 6px 0 0; color: rgba(255,255,255,0.75)">
+          Estas frases son mi manera de decirte cuánto significas para mí 💖
+        </p>
+      </div>
+
+      <div class="gallery">
+        <div class="card-item">
+          <div class="thumb">
+            <img src="https://i.pinimg.com/564x/3c/2e/5d/3c2e5d51f77f2b5f7db0197b6b48e0e1.jpg" alt="Taekook 1">
+          </div>
+          <div class="text-over">
+            “Eres lo que siempre soñé sin darme cuenta, lo que pedí en silencio y hoy tengo conmigo.”
+          </div>
+        </div>
+
+        <div class="card-item">
+          <div class="thumb">
+            <img src="https://i.pinimg.com/564x/1f/ea/14/1fea148c61e3c4278b8c8dcf6f0dc56e.jpg" alt="Taekook 2">
+          </div>
+          <div class="text-over">
+            “Hay canciones que hablan de amor, pero ninguna se compara con lo que siento por ti.”
+          </div>
+        </div>
+
+        <div class="card-item">
+          <div class="thumb">
+            <img src="https://i.pinimg.com/564x/08/18/8d/08188d90b5e79c4105f9d9aee4b36a86.jpg" alt="Taekook 3">
+          </div>
+          <div class="text-over">
+            “Eres mi lugar favorito, la calma en medio de todo y la certeza de que todo vale la pena.”
+          </div>
+        </div>
+
+        <div class="card-item">
+          <div class="thumb">
+            <img src="https://i.pinimg.com/564x/32/56/85/32568553b90b8d568ec1e1f1fb4a3df2.jpg" alt="Taekook 4">
+          </div>
+          <div class="text-over">
+            “Desde que llegaste, todo suena distinto: la vida se volvió música contigo.”
+          </div>
+        </div>
+
+        <div class="card-item">
+          <div class="thumb">
+            <img src="https://i.pinimg.com/564x/c9/f0/8b/c9f08b1d16f7f9d51c84b6213d75a7cb.jpg" alt="Taekook 5">
+          </div>
+          <div class="text-over">
+            “Dicen que el amor se escribe con palabras, pero el nuestro se escribe con momentos que jamás olvidaré.”
+          </div>
+        </div>
+
+        <div class="card-item">
+          <div class="thumb">
+            <img src="https://i.pinimg.com/564x/29/c0/cc/29c0cc2d12df99c74d5e49da2c8f82a3.jpg" alt="Taekook 6">
+          </div>
+          <div class="text-over">
+            “Si la vida fuera una canción, tú serías la parte que siempre quiero repetir.”
+          </div>
+        </div>
+      </div>
+
+      <div class="music">
+        <p>🎶 Nuestra canción, hermosa como tu</p>
+        <iframe width="100%" height="180" src="https://www.youtube.com/embed/98Akpf1ph2o?autoplay=1&loop=1&playlist=98Akpf1ph2o" 
+        frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+      </div>
+
+      <footer>Con todo mi mi amor, mi bello amado Jonathan, el dueño de mi corazon 💖</footer>
+    </div>
+  </div>
+
+  <script>
+    document.getElementById('showBtn').addEventListener('click', function(){
+      document.getElementById('surprise').style.display = 'block';
+      window.scrollTo({ top: document.body.scrollHeight, behavior: 'smooth' });
+    });
+  </script>
+</body>
+</html>
